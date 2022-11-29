@@ -19,6 +19,8 @@ The mapping follows the same nomenclature as GENIE (which follows cBioPortal voc
  
 For -1.5 entries, we actually convert them to -2 instead of -1.
 
+In the package, any CNA event (1, 2, -1, -1.5, -2) will be counted as an event in the binary matrix unless `high_level_cna_only` is changed to `TRUE`
+
 Sources
 2022-11-05 Email with Ritika 
 https://docs.cbioportal.org/file-formats/#discrete-copy-number-data 
